@@ -26,7 +26,8 @@ golang 에서 nil 이란 무엇인가<br>
 [nil이란무엇인가(참고블로그)](https://2kindsofcs.tistory.com/3#:~:text=%2D%20nil%EC%9D%80%20%ED%8F%AC%EC%9D%B8%ED%84%B0%2C%20%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4%2C,%EC%97%90%EB%9F%AC%EA%B0%80%20%EB%82%A0%20%EB%95%8C%EA%B0%80%20%EC%9E%88%EB%8B%A4.&text=nil%20%7B%20return%20nil%2C%20err%20%7D%20return%20u.)<br>
 6.Pointer   <br>
 [포인터개념](https://medium.com/@toby2009/golang-pointer-%ED%8F%AC%EC%9D%B8%ED%84%B0-new-function-4a9944030f86)<br>
-7.Errors     (복습필요)    <br>
+7.Errors     (복습필요) <br>
+[Error처리의 개념](https://edu.goorm.io/learn/lecture/2010/%ED%95%9C-%EB%88%88%EC%97%90-%EB%81%9D%EB%82%B4%EB%8A%94-%EA%B3%A0%EB%9E%AD-%EA%B8%B0%EC%B4%88/lesson/322393/%EC%97%90%EB%9F%AC-%EC%B2%98%EB%A6%AC%EC%9D%98-%EA%B8%B0%EB%B3%B8)   <br>
 <br>
 ## 주말예정 <br>
 (복습필요) 항목 복습하기, 이하의 항목들 예습하기 <br>
